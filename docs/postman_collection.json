@@ -1,0 +1,3121 @@
+{
+  "info": {
+    "name": "Store API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "admin/auth",
+      "item": [
+        {
+          "name": "POST /admin/auth/login",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/login",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/auth/logout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/logout",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/auth/me",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/auth/me",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/auth/refresh",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/refresh",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/auth/forgot-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/forgot-password",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/auth/reset-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/reset-password",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/auth/change-password",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/auth/change-password",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/auth/profile",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/auth/profile",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/auth/sessions",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/auth/sessions",
+            "header": []
+          }
+        },
+        {
+          "name": "DELETE /admin/auth/sessions/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/auth/sessions/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/auth/2fa/setup",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/2fa/setup",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/auth/2fa/verify",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/2fa/verify",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/auth/2fa/disable",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/2fa/disable",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/auth/reauth",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/auth/reauth",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "POST /auth/register",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/auth/register",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /auth/login",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/auth/login",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /auth/logout",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/auth/logout",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /auth/me",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/auth/me",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /auth/forgot-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/auth/forgot-password",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /auth/reset-password",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/auth/reset-password",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /auth/verify-email",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/auth/verify-email",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /auth/google",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/auth/google",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /auth/google/callback",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/auth/google/callback",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/categories",
+      "item": [
+        {
+          "name": "GET /admin/categories",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/categories",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/categories",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/categories",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/categories/tree",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/categories/tree",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/categories/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/categories/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/categories/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/categories/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/categories/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/categories/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/categories/reorder",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/categories/reorder",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/categories/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/categories/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/products",
+      "item": [
+        {
+          "name": "GET /admin/products",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/products",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/products",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/products",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/products/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/products/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/products/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/products/:id/cod",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/cod",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/products/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/products/:id/duplicate",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/duplicate",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/products/:id/variants",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/variants",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/products/:id/variants/:variantId",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/variants/{{variantId}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/products/:id/variants/:variantId",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/variants/{{variantId}}",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/products/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/products/export",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/products/import",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/products/import",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/products/low-stock",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/products/low-stock",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/products/:id/inventory",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/inventory",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/products/:id/reservations",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/products/{{id}}/reservations",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/inventory",
+      "item": [
+        {
+          "name": "GET /admin/inventory/low-stock",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/inventory/low-stock",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/inventory",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/inventory",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/inventory/transactions",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/inventory/transactions",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/inventory/adjust",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/inventory/adjust",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "item": [
+        {
+          "name": "GET /categories",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/categories",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /categories/:slug",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/categories/{{slug}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "item": [
+        {
+          "name": "GET /products",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/search",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/search",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/featured",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/featured",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/new-arrivals",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/new-arrivals",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/top-selling",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/top-selling",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/offers",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/offers",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/:slug",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/{{slug}}",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/:slug/related",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/{{slug}}/related",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /products/:id/reviews",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/products/{{id}}/reviews",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /products/:id/reviews",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/products/{{id}}/reviews",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/media",
+      "item": [
+        {
+          "name": "GET /admin/media/config",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/media/config",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/media/upload",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/media/upload",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/media/upload/bulk",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/media/upload/bulk",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/media/upload/sign",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/media/upload/sign",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/media/upload/video",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/media/upload/video",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/media/:id/crop",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/media/{{id}}/crop",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/media/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/media/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/media/:id/status",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/media/{{id}}/status",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/media/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/media/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/media/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/media/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "account",
+      "item": [
+        {
+          "name": "POST /account/uploads",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/account/uploads",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /account/profile",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/account/profile",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /account/profile",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/account/profile",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /account/addresses",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/account/addresses",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /account/addresses",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/account/addresses",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /account/addresses/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/account/addresses/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /account/addresses/:id/default",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/account/addresses/{{id}}/default",
+            "header": []
+          }
+        },
+        {
+          "name": "DELETE /account/addresses/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/account/addresses/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "cart",
+      "item": [
+        {
+          "name": "GET /cart",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/cart",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /cart/items",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/cart/items",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /cart/items/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/cart/items/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /cart/items/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/cart/items/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "DELETE /cart",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/cart",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /cart/apply-coupon",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/cart/apply-coupon",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /cart/coupon",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/cart/coupon",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /cart/validate",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/cart/validate",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "wishlist",
+      "item": [
+        {
+          "name": "GET /wishlist",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/wishlist",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /wishlist/items",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/wishlist/items",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /wishlist/items/:productId",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/wishlist/items/{{productId}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /wishlist/items/:productId/move-to-cart",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/wishlist/items/{{productId}}/move-to-cart",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "shipping",
+      "item": [
+        {
+          "name": "POST /shipping/check-serviceability",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/shipping/check-serviceability",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /shipping/calculate",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/shipping/calculate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "checkout",
+      "item": [
+        {
+          "name": "POST /checkout/validate",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/checkout/validate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /checkout/summary",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/checkout/summary",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /checkout/payment-methods",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/checkout/payment-methods",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /checkout/create-order",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/checkout/create-order",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "payments",
+      "item": [
+        {
+          "name": "POST /payments/create",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/payments/create",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /payments/verify",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/payments/verify",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /payments/:id/retry",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/payments/{{id}}/retry",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /payments/:id/status",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/payments/{{id}}/status",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /payments/webhook/:provider",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/payments/webhook/{{provider}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "item": [
+        {
+          "name": "GET /orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/orders",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /orders/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/orders/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /orders/:id/cancel",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/orders/{{id}}/cancel",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /orders/:id/tracking",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/orders/{{id}}/tracking",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /orders/:id/invoice",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/orders/{{id}}/invoice",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /orders/:id/refund-preference",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/orders/{{id}}/refund-preference",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/orders",
+      "item": [
+        {
+          "name": "GET /admin/orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/orders/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/export",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/orders/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/orders/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/accept",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/accept",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/cancel",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/cancel",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/notes",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/notes",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/orders/:id/timeline",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/timeline",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/orders/:id/invoice",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/invoice",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/orders/:id/payments",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/payments",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/payment/reconcile",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/payment/reconcile",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/cod/collect",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/cod/collect",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/refund",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/refund",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/refunds/:refundId/retry",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/refunds/{{refundId}}/retry",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/shipment",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/shipment",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/orders/:id/shipment",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/shipment",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/orders/:id/shipment",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/shipment",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/orders/:id/shipment/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/shipment/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/orders/:id/payment/events",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/payment/events",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/orders/:id/payment/retry-reconciliation",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/orders/{{id}}/payment/retry-reconciliation",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "returns",
+      "item": [
+        {
+          "name": "POST /returns",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/returns",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /returns",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/returns",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /returns/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/returns/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/returns",
+      "item": [
+        {
+          "name": "GET /admin/returns",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/returns",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/returns/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/returns/:id/approve",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/approve",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/returns/:id/reject",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/reject",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/returns/:id/pickup",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/pickup",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/returns/:id/inspection",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/inspection",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/returns/:id/refund",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/refund",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/returns/:id/refunds",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/refunds",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/returns/:id/timeline",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/returns/{{id}}/timeline",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/coupons",
+      "item": [
+        {
+          "name": "GET /admin/coupons",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/coupons",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/coupons",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/coupons",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/coupons/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/coupons/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/coupons/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/coupons/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/coupons/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/coupons/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/coupons/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/coupons/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/coupons/:id/usage",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/coupons/{{id}}/usage",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "coupons",
+      "item": [
+        {
+          "name": "POST /coupons/validate",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/coupons/validate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/customers",
+      "item": [
+        {
+          "name": "GET /admin/customers",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/customers",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/customers/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/customers/export",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/customers/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/customers/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/customers/:id/orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/customers/{{id}}/orders",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/customers/:id/returns",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/customers/{{id}}/returns",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/customers/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/customers/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/customers/:id/wallet",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/customers/{{id}}/wallet",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/customers/:id/wallet/adjust",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/customers/{{id}}/wallet/adjust",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/blogs",
+      "item": [
+        {
+          "name": "GET /admin/blogs",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/blogs",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/blogs",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/blogs",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/blogs/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/blogs/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/blogs/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/blogs/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/blogs/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/blogs/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/blogs/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/blogs/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "blogs",
+      "item": [
+        {
+          "name": "GET /blogs",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/blogs",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /blogs/:slug",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/blogs/{{slug}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/banners",
+      "item": [
+        {
+          "name": "GET /admin/banners",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/banners",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/banners",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/banners",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/banners/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/banners/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/banners/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/banners/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/banners/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/banners/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/banners/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/banners/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/banners/reorder",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/banners/reorder",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "banners",
+      "item": [
+        {
+          "name": "GET /banners",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/banners",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/reviews",
+      "item": [
+        {
+          "name": "GET /admin/reviews",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/reviews",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/reviews/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/reviews/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/reviews/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/reviews/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /admin/reviews/:id/reply",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/reviews/{{id}}/reply",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "reviews",
+      "item": [
+        {
+          "name": "PATCH /reviews/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/reviews/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /reviews/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/reviews/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "support",
+      "item": [
+        {
+          "name": "POST /support/tickets",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/support/tickets",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /support/tickets",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/support/tickets",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /support/tickets/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/support/tickets/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /support/tickets/:id/reply",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/support/tickets/{{id}}/reply",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "contact",
+      "item": [
+        {
+          "name": "POST /contact",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/contact",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/support",
+      "item": [
+        {
+          "name": "GET /admin/support/tickets",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/support/tickets",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/support/tickets/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/support/tickets/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/support/tickets/:id/reply",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/support/tickets/{{id}}/reply",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/support/tickets/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/support/tickets/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/support/tickets/:id/priority",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/support/tickets/{{id}}/priority",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/support/tickets/:id/assign",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/support/tickets/{{id}}/assign",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/users",
+      "item": [
+        {
+          "name": "GET /admin/users",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/users",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/users/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/users/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/users",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/users",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/users/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/users/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/users/:id/status",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/users/{{id}}/status",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/users/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/users/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/permissions",
+      "item": [
+        {
+          "name": "GET /admin/permissions",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/permissions",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/roles",
+      "item": [
+        {
+          "name": "GET /admin/roles",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/roles",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/roles",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/roles",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "PATCH /admin/roles/:id",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/roles/{{id}}",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /admin/roles/:id",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v1/admin/roles/{{id}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/audit-logs",
+      "item": [
+        {
+          "name": "GET /admin/audit-logs",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/audit-logs",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/audit-logs/:id",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/audit-logs/{{id}}",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/audit-logs/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/audit-logs/export",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/branding",
+      "item": [
+        {
+          "name": "GET /admin/branding",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/branding",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/settings",
+      "item": [
+        {
+          "name": "GET /admin/settings",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/settings/general",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/general",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/general",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/general",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/features",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/features",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/features",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/features",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/payments",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/payments",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/payments",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/payments",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/shipping",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/shipping",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/shipping",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/shipping",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/tax",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/tax",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/tax",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/tax",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/notifications",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/notifications",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/notifications",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/notifications",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/policies",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/policies",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/policies",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/policies",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/website",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/website",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/website",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/website",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/seo",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/seo",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/seo",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/seo",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/maintenance",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/maintenance",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/maintenance",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/maintenance",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "GET /admin/settings/alerts",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/settings/alerts",
+            "header": []
+          }
+        },
+        {
+          "name": "PATCH /admin/settings/alerts",
+          "request": {
+            "method": "PATCH",
+            "url": "{{baseUrl}}/api/v1/admin/settings/alerts",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "item": [
+        {
+          "name": "GET /settings/public",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/settings/public",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "policies",
+      "item": [
+        {
+          "name": "GET /policies/:slug",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/policies/{{slug}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "item": [
+        {
+          "name": "GET /pages/:slug",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/pages/{{slug}}",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "homepage",
+      "item": [
+        {
+          "name": "GET /homepage",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/homepage",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/dashboard",
+      "item": [
+        {
+          "name": "GET /admin/dashboard/summary",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/summary",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/revenue",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/revenue",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/orders",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/orders",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/customers",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/customers",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/attention",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/attention",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/top-selling",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/top-selling",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/breakdown",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/breakdown",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/margins",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/margins",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/dashboard/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard/export",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "admin/system",
+      "item": [
+        {
+          "name": "GET /admin/system/health",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/system/health",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /admin/system/jobs",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/system/jobs",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/system/jobs/:id/retry",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/admin/system/jobs/{{id}}/retry",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "wallet",
+      "item": [
+        {
+          "name": "GET /wallet",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/wallet",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /wallet/transactions",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/wallet/transactions",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /wallet/topup",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/wallet/topup",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "POST /wallet/topup/verify",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v1/wallet/topup/verify",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
